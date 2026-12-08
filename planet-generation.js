@@ -30,8 +30,9 @@ const u_colormap = regl.texture({
 
 
 /* UI parameters */
-let N = 10000;
-let P = 20;
+let N = 10000; // number of regions
+let P = 20; // number of plates
+let O = 70; // percentage of plates that are ocean
 let jitter = 0.75;
 let rotation = -1;
 let drawMode = 'centroid';
@@ -40,6 +41,7 @@ let draw_plateBoundaries = false;
 
 window.setN = newN => { N = newN; generateMesh(); };
 window.setP = newP => { P = newP; generateMap(); };
+window.setO = newO => { O = newO; generateMap(); }
 window.setJitter = newJitter => { jitter = newJitter; generateMesh(); };
 window.setRotation = newRotation => { rotation = newRotation; draw(); };
 window.setDrawMode = newMode => { drawMode = newMode; draw(); };
@@ -659,7 +661,7 @@ function generateMap() {
     map.plate_vec = result.plate_vec;
     map.plate_is_ocean = new Set();
     for (let r of map.plate_r) {
-        if (makeRandInt(r)(10) < 5) {
+        if (makeRandInt(r)(100) < O) {
             map.plate_is_ocean.add(r);
             // TODO: either make tiny plates non-ocean, or make sure tiny plates don't create seeds for rivers
         }
