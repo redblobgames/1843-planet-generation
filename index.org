@@ -237,6 +237,7 @@ There's so much I didn't have time to implement. Mountains don't look right. Tem
 
 Unorganized set of links:
 
+- [[https://www.youtube.com/playlist?list=PLFt_AvWsXl0cONs3T0By4puYy6GM22ko8][Sebastian Lague's youtube series about planet generation]]
 - https://blogs.egu.eu/divisions/ts/2020/09/30/ts-must-read-papers-mckenzie-and-parker-1967/ - 1967 paper about mathematical modeling
 - https://worldbuildingpasta.blogspot.com/2020/01/an-apple-pie-from-scratch-part-va.html
 - https://mythcreants.com/blog/crafting-plausible-maps/ - overview, not about plates specifically
@@ -264,6 +265,7 @@ Unorganized set of links:
 - [[https://web.archive.org/web/20220707094343/http://blog.particracy.com/worlds-and-their-geography/]]
 - https://forhinhexes.blogspot.com/2018/04/tectonics-primer.html
 - http://entropicparticles.com/generation-of-fault-lines/
+- https://www.youtube.com/watch?v=7xL0udlhnqI - spheres, noise, plate tectonics
 
 Further reading for planetary climate:
 
@@ -276,6 +278,6 @@ Further reading for planetary climate:
 #+begin_export html
   <x:footer>
     Created 22 Oct 2018;
-    <!-- hhmts start -->Last modified: 29 Jan 2026<!-- hhmts end -->
+    <!-- hhmts start -->Last modified: 26 Sep 2026<!-- hhmts end -->
   </x:footer>
 #+end_export
